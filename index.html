@@ -3,308 +3,310 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rinterio</title>
+    <link rel="stylesheet" href="reset.css">
     <link rel="stylesheet" href="style.css">
     <script src="https://kit.fontawesome.com/5a35b6a23c.js" crossorigin="anonymous"></script>
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=north_east" />
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="navbar container">
-                <div class="nav-left">
-                    <h3>↗</h3>
-                    <h2>Rinterio</h2>
-                </div>
-    
-                <div class="nav-middle">
-                    <ul>
-                        <li>Home</li>
-                        <li>Services</li>
-                        <li>Portfolio</li>
-                        <li>Blogs</li>
-                        <li>Contacts Us</li>
-                    </ul>
-                </div>
-                <div class="nav-right">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    <h2>Book Consult <span class="material-symbols-outlined">
-                        north_east
-                        </span></h2>     
-                </div>
-                <button class="menu"><i class="fa-solid fa-bars" id="menu"></i></button>
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">
+                <h3 class="logo-icon">↗</h3>
+                <h2 class="logo-text">Rinterio</h2>
+            </a>
+
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Portfolio</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Blogs</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Contacts Us</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <a href="#" class="btn btn-primary">Book Consult <span class="material-symbols-outlined">
+                    north_east
+                    </span></a>
             </div>
+            <button class="menu-toggle"><i class="fa-solid fa-bars" id="menu"></i></button>
         </nav>
-        <!--Hero-->
-        <div class="hero-middle">
-            <img src="assets/banner.png" alt="">
-            <h1>A barn house of this design has a
-                striking appearance</h1>
-            <p>The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood, sleek metal
-                accents, and large windows that flood the space with natural light.</p>  
-            <h2>View Details <span class="material-symbols-outlined">
+        <section class="hero">
+            <img src="assets/banner.png" alt="A modern barn house" class="hero-banner">
+            <h1 class="hero-title">A barn house of this design has a striking appearance</h1>
+            <p class="hero-text">The barn house captivates with its blend of rustic charm and modern sophistication, featuring weathered wood, sleek metal
+                accents, and large windows that flood the space with natural light.</p>
+            <a href="#" class="btn btn-secondary">View Details <span class="material-symbols-outlined">
                 north_east
-                </span></h2>      
-        </div>
+                </span></a>
+        </section>
     </header>
 
     <main>
-        <section class="frst-section">
-            <img src="assets/Vector.png" class="img1" alt="">
-            <div class="container flexing new">
-                <div class="frst-right">
+        <section class="about-us container">
+            <div class="about-us-content">
+                <div class="about-us-text">
                     <h4>→ About Us</h4>
                     <h1>We design thoughtful, liveable spaces</h1>
-                    <p>The barn house captivates with its blend of rustic charm  and
+                    <p>The barn house captivates with its blend of rustic charm and
                         modern sophistication, featuring weathered wood, sleek metal accents.</p>
-                    <div class="boxi">
-                        <div class="comercial">
-                            <img src="assets/commercial.png" alt="">
+                    <div class="about-us-features">
+                        <div class="feature">
+                            <img src="assets/commercial.png" alt="Commercial building icon">
                             <div>
                                 <h2>Commercial</h2>
                                 <p>The barn house captivates with its blend
                                     of rustic charm and modern.</p>
                             </div>
-                        </div> 
-                        <div class="residencial">
-                            <img src="assets/residential.png" alt="">
+                        </div>
+                        <div class="feature">
+                            <img src="assets/residential.png" alt="Residential building icon">
                             <div>
                                 <h2>Residencial</h2>
                                 <p>The barn house captivates with its blend
                                     of rustic charm and modern.</p>
                             </div>
-                        </div> 
-                    </div> 
-                </div>
-                <div class="frst-left">
-                    <img  src="assets/Rectangle.png" class="img2" alt="">
-                </div>
-            </div>
-
-            <div class="review container flexing">
-                <div>
-                    <i class='bx bx-comment-detail'></i>
-                    <h2>235+</h2>
-                    <p>Happy Client Review</p>
-                </div>
-                <div>
-                    <i class="fa-regular fa-envelope-open"></i>
-                    <h2>50+</h2>
-                    <p>Work departments</p>
-                </div>
-                <div>
-                    <i class="fa-solid fa-user-group"></i>
-                    <h2>30k+</h2>
-                    <p>Our Happy Client</p>
-                </div>
-                <div>
-                    <i class="fa-solid fa-user-group"></i>
-                    <h2>307+</h2>
-                    <p>Staff Members</p>
-                </div>
-            </div>
-
-            <div class="vision">
-                <h3>→ How we works</h3>
-                <h1>Our Work Process</h1>
-                <p class="up">The barn house captivates with its blend of rustic charm and modern sophistication,
-                    featuring weathered wood, sleek metal accents.</p>
-                <div class="process flexing">
-                    <div class="concept">
-                        <img src="assets/concept.png" alt="">
-                        <h2>Concept</h2>
-                        <p>The barn house captivates
-                            with its blend of rustic charm
-                            and modern.</p>
-                    </div>
-                    <div class="design">
-                        <img src="assets/flow-chart.png" alt="">
-                        <h2>Design Process</h2>
-                        <p>The barn house captivates
-                            with its blend of rustic charm
-                            and modern.</p>
-                    </div>
-                    <div class="super">
-                        <img src="assets/vision.png" alt="">
-                        <h2>Supervission</h2>
-                        <p>The barn house captivates
-                            with its blend of rustic charm
-                            and modern.</p>
-                    </div>
-                    <div class="budget">
-                        <img src="assets/budget-planning.png" alt="">
-                        <h2>Budget Planning</h2>
-                        <p>The barn house captivates
-                            with its blend of rustic charm
-                            and modern.</p>
-                    </div>
-                </div>    
-            </div>
-        </section>
-
-        <!--secend section-->
-        <section>
-            <div class="explore">
-                <h3>→ Explore our Latest works</h3>
-                <h1>Our Latest Portfolio</h1>
-                <p>The barn house captivates with its blend of rustic charm and modern sophistication,
-                featuring weathered wood, sleek metal accents.</p>
-            </div>
-            
-            <div class="port container">
-                
-                    <div class="content">
-                        <div class="box1">
-                            <img src="assets/img1.png" alt="">
-                          
-                            <div class="textbox">
-                            <h2>Commercial</h2>
-                            <p>The barn house captivates with its blend of rustic charm
-                                and modern. The barn house captivates with its blend of
-                                rustic charm and modern .</p>
-                            <div class="btn"><h3>View Details</h3><h4>↗</h4></div>    
-                          </div>
-                          
-                        </div>
-                        <div class="box2">
-                            <img src="assets/img2.png" alt="">
                         </div>
                     </div>
-                    
-                    <div class="content2">
-                        <div class="box3">
-                            <img src="assets/img3.png" alt="">
-                        </div>
-                        
-                        <div class="box4">
-                            <img width="300" src="assets/img4.png" alt="">
-                              
-                             <div class="textbox">
-                                 <h2>Commercial</h2>
-                                 <p>The barn house captivates with its blend of
-                                rustic charm and modern .</p>
-                                <div class="btn"><h3>View Details</h3><h4>↗</h4></div>    
-                             </div>
-                        </div>
-                        <div class="box5">
-                            <img src="assets/img5.png" alt="">
-                        </div>
-                    </div>
-                    
-                
-            </div>    
-        </section>
-
-        <section id="Articles">
-            <div class="Articles">
-                <h3>→ Rinterio News</h3>
-                <h1>Read Our Articles and News</h1>
-                <p>The barn house captivates with its blend of rustic charm and modern sophistication,
-                featuring weathered wood, sleek metal accents.</p>
-            </div>
-            <div class="admin">
-                <div class="box6">
-                    <img src="assets/article1.png" class="img3" alt="">
-                    <div class="tablet">
-                        <div class="flexing date">
-                            <i class='bx bx-calendar'></i>
-                            <h5>July14, 2024</h5>
-                            <i class='bx bx-user-circle'></i>
-                            <h5>By Admin</h5>
-                        </div>
-                        <div class="para">
-                            <h2>How to choose the furniture right of your home.</h2>
-                            <p>The barn house captivates with its blend of
-                            rustic charm and modern.</p>
-                            <div class="flexing read"><h3>Read More</h3><h4>↗</h4></div> 
-                        </div> 
-                    </div>  
                 </div>
-
-                <div class="box6">
-                    <img src="assets/article2.png" alt="">
-                    <div class="tablet">
-                        <div class="flexing date">
-                            <i class='bx bx-calendar'></i>
-                            <h5>July14, 2024</h5>
-                            <i class='bx bx-user-circle'></i>
-                            <h5>By Admin</h5>
-                        </div>
-                        <div class="para">
-                            <h2>How to choose the furniture right of your home.</h2>
-                            <p>The barn house captivates with its blend of
-                            rustic charm and modern.</p>
-                            <div class="flexing read"><h3>Read More</h3><h4>↗</h4></div>
-                        </div>   
-                    </div> 
-                </div>
-
-                <div class="box6">
-                    <img src="assets/article3.png" alt="">
-                    <div class="tablet">
-                        <div class="flexing date">
-                            <i class='bx bx-calendar'></i>
-                            <h5>July14, 2024</h5>
-                            <i class='bx bx-user-circle'></i>
-                            <h5>By Admin</h5>
-                        </div>
-                        <div class="para">
-                            <h2>How to choose the furniture right of your home.</h2>
-                            <p>The barn house captivates with its blend of
-                            rustic charm and modern.</p>
-                            <div class="flexing read"><h3>Read More</h3><h4>↗</h4></div>
-                        </div>   
-                    </div>  
+                <div class="about-us-image">
+                    <img src="assets/Rectangle.png" alt="A modern living room">
                 </div>
             </div>
         </section>
 
-        <!--form-->
-        <section id="form">
-            <div class="Articles">
-                <h3>→ Let's Connect</h3>
-                <h1>Let's Discuss Next Project</h1>
-                <p>The barn house captivates with its blend of rustic charm and modern sophistication,
-                featuring weathered wood, sleek metal accents.</p>
+        <section class="stats container">
+            <div class="stat">
+                <i class='bx bx-comment-detail'></i>
+                <h2>235+</h2>
+                <p>Happy Client Review</p>
             </div>
-            <div class="form">
-                <form action="">
-                    <input type="text" placeholder="First Name*">
-                    <input type="text" placeholder="Last Name*">
-                    <input type="text" placeholder="Phone Number*">
-                    <input type="text" placeholder="Email Number*">
-                    <textarea type="text" name="massage" placeholder="Write your massage here" id="textarea"></textarea>
-                    <button>Send Mail <span class="material-symbols-outlined">
+            <div class="stat">
+                <i class="fa-regular fa-envelope-open"></i>
+                <h2>50+</h2>
+                <p>Work departments</p>
+            </div>
+            <div class="stat">
+                <i class="fa-solid fa-user-group"></i>
+                <h2>30k+</h2>
+                <p>Our Happy Client</p>
+            </div>
+            <div class="stat">
+                <i class="fa-solid fa-user-group"></i>
+                <h2>307+</h2>
+                <p>Staff Members</p>
+            </div>
+        </section>
+
+        <section class="work-process container">
+            <h3>→ How we works</h3>
+            <h1>Our Work Process</h1>
+            <p class="section-description">The barn house captivates with its blend of rustic charm and modern sophistication,
+                featuring weathered wood, sleek metal accents.</p>
+            <div class="process-cards">
+                <div class="card">
+                    <img src="assets/concept.png" alt="A lightbulb icon representing concept">
+                    <h2>Concept</h2>
+                    <p>The barn house captivates
+                        with its blend of rustic charm
+                        and modern.</p>
+                </div>
+                <div class="card">
+                    <img src="assets/flow-chart.png" alt="A flowchart icon representing design process">
+                    <h2>Design Process</h2>
+                    <p>The barn house captivates
+                        with its blend of rustic charm
+                        and modern.</p>
+                </div>
+                <div class="card">
+                    <img src="assets/vision.png" alt="An eye icon representing supervision">
+                    <h2>Supervission</h2>
+                    <p>The barn house captivates
+                        with its blend of rustic charm
+                        and modern.</p>
+                </div>
+                <div class="card">
+                    <img src="assets/budget-planning.png" alt="A calculator icon representing budget planning">
+                    <h2>Budget Planning</h2>
+                    <p>The barn house captivates
+                        with its blend of rustic charm
+                        and modern.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio container">
+            <h3>→ Explore our Latest works</h3>
+            <h1>Our Latest Portfolio</h1>
+            <p>The barn house captivates with its blend of rustic charm and modern sophistication,
+                featuring weathered wood, sleek metal accents.</p>
+            <div class="portfolio-gallery">
+                <div class="portfolio-item">
+                    <img src="assets/img1.png" alt="A modern kitchen">
+                    <div class="portfolio-text">
+                        <h2>Commercial</h2>
+                        <p>The barn house captivates with its blend of rustic charm
+                            and modern. The barn house captivates with its blend of
+                            rustic charm and modern .</p>
+                        <a href="#" class="btn btn-secondary">View Details<h4>↗</h4></a>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="assets/img2.png" alt="A modern living room">
+                    <div class="portfolio-text">
+                        <h2>Residential Interior</h2>
+                        <p>A beautifully designed residential space focusing on comfort and modern aesthetics.</p>
+                        <a href="#" class="btn btn-secondary">View Details<h4>↗</h4></a>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="assets/img3.png" alt="A modern bedroom">
+                    <div class="portfolio-text">
+                        <h2>Bedroom Design</h2>
+                        <p>An elegant and serene bedroom design for ultimate relaxation and style.</p>
+                        <a href="#" class="btn btn-secondary">View Details<h4>↗</h4></a>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img width="300" src="assets/img4.png" alt="A modern bathroom">
+                    <div class="portfolio-text">
+                        <h2>Commercial</h2>
+                        <p>The barn house captivates with its blend of
+                            rustic charm and modern .</p>
+                        <a href="#" class="btn btn-secondary">View Details<h4>↗</h4></a>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="assets/img5.png" alt="A modern office">
+                    <div class="portfolio-text">
+                        <h2>Office Space</h2>
+                        <p>A productive and modern office environment designed for efficiency and comfort.</p>
+                        <a href="#" class="btn btn-secondary">View Details<h4>↗</h4></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="articles container">
+            <h3>→ Rinterio News</h3>
+            <h1>Read Our Articles and News</h1>
+            <p>The barn house captivates with its blend of rustic charm and modern sophistication,
+                featuring weathered wood, sleek metal accents.</p>
+            <div class="article-cards">
+                <article class="article-card">
+                    <img src="assets/article1.png" alt="A person choosing furniture">
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span><i class='bx bx-calendar'></i>July14, 2024</span>
+                            <span><i class='bx bx-user-circle'></i>By Admin</span>
+                        </div>
+                        <h2>How to choose the furniture right of your home.</h2>
+                        <p>The barn house captivates with its blend of
+                            rustic charm and modern.</p>
+                        <a href="#" class="btn btn-secondary">Read More<h4>↗</h4></a>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <img src="assets/article2.png" alt="A modern living room with new furniture">
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span><i class='bx bx-calendar'></i>July14, 2024</span>
+                            <span><i class='bx bx-user-circle'></i>By Admin</span>
+                        </div>
+                        <h2>How to choose the furniture right of your home.</h2>
+                        <p>The barn house captivates with its blend of
+                            rustic charm and modern.</p>
+                        <a href="#" class="btn btn-secondary">Read More<h4>↗</h4></a>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <img src="assets/article3.png" alt="A person looking at furniture blueprints">
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span><i class='bx bx-calendar'></i>July14, 2024</span>
+                            <span><i class='bx bx-user-circle'></i>By Admin</span>
+                        </div>
+                        <h2>How to choose the furniture right of your home.</h2>
+                        <p>The barn house captivates with its blend of
+                            rustic charm and modern.</p>
+                        <a href="#" class="btn btn-secondary">Read More<h4>↗</h4></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-form container">
+            <h3>→ Let's Connect</h3>
+            <h1>Let's Discuss Next Project</h1>
+            <p>The barn house captivates with its blend of rustic charm and modern sophistication,
+                featuring weathered wood, sleek metal accents.</p>
+            <form action="#">
+                <div class="form-group">
+                    <label for="first-name">First Name</label>
+                    <input type="text" id="first-name" placeholder="First Name*">
+                </div>
+                <div class="form-group">
+                    <label for="last-name">Last Name</label>
+                    <input type="text" id="last-name" placeholder="Last Name*">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="text" id="phone" placeholder="Phone Number*">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Email*">
+                </div>
+                <div class="form-group form-group-full">
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" placeholder="Write your massage here"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Mail <span class="material-symbols-outlined">
                         north_east
                         </span></button>
-                </form>
-            </div>
+            </form>
         </section>
 
-        <!--footer-->
-
-        <footer>
-            <div class="footer-mother">
-                <div class="footer-logo">
-                    <h2>↗</h2>
-                    <h1>Rinterio</h1>
-                </div>
-                <div class="footer-body">
-                    <p>The barn house captivates with its blend of rustic charm and modern sophistication,
-                        featuring weathered wood, sleek metal accents.</p>
+    <footer class="footer">
+        <div class="footer-content container">
+            <div class="footer-logo">
+                <a href="#" class="logo">
+                    <h3 class="logo-icon">↗</h3>
+                    <h2 class="logo-text">Rinterio</h2>
+                </a>
+                <p>The barn house captivates with its blend of rustic charm and modern sophistication,
+                    featuring weathered wood, sleek metal accents.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Pages</h3>
                     <ul>
-                        <li>Home</li>
-                        <li>Services</li>
-                        <li>Portfolio</li>
-                        <li>Blogs</li>
-                        <li>Contact Us</li>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Contact Us</a></li>
                     </ul>
-                    <h3>Book Consult</h3>    
+                </div>
+                <div class="footer-column">
+                    <h3>Socials</h3>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
                 </div>
             </div>
-        </footer>
+            <div class="footer-consult">
+                <h3>Book Consult</h3>
+            </div>
+        </div>
+    </footer>
     </main>
-    
+    <script src="script.js"></script>
 </body>
 </html>
